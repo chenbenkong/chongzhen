@@ -1,0 +1,454 @@
+.exam-screen {
+  padding: 40px;
+  min-height: 100vh;
+  background-color: #0d0a07;
+  color: #c9b896;
+  border: 1px solid #2a2015;
+}
+
+.exam-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.exam-header h2 {
+  font-size: 2rem;
+  color: #c9a227;
+  letter-spacing: 15px;
+  text-shadow: 0 0 20px rgba(201, 162, 39, 0.4);
+  margin-bottom: 12px;
+}
+
+.exam-subtitle {
+  font-size: 0.92rem;
+  color: #6b5a3a;
+  font-style: italic;
+  letter-spacing: 1px;
+}
+
+.exam-progress {
+  background: linear-gradient(165deg, #161210 0%, #0d0a08 100%);
+  border: 1px solid #2a2015;
+  border-radius: 4px;
+  padding: 28px 32px;
+  margin-bottom: 24px;
+}
+
+.progress-track {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.progress-track::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 30px;
+  right: 30px;
+  height: 2px;
+  background: #1a150f;
+  z-index: 0;
+}
+
+.progress-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+
+.node-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1a150f;
+  border: 2px solid #2a2015;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  transition: background, color, border-color, transform, box-shadow, opacity, fill, stroke 0.3s ease;
+}
+
+.progress-node.completed .node-circle {
+  background: rgba(74, 140, 58, 0.15);
+  border-color: #4a8c3a;
+  color: #6a9a4a;
+}
+
+.progress-node.active .node-circle {
+  background: rgba(201, 162, 39, 0.1);
+  border-color: #c9a227;
+  color: #d4a520;
+  box-shadow: 0 0 12px rgba(201, 162, 39, 0.2);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 12px rgba(201, 162, 39, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(201, 162, 39, 0.35); }
+}
+
+.progress-node.future .node-circle {
+  opacity: 0.4;
+}
+
+.node-label {
+  font-size: 0.8rem;
+  color: #6b5a3a;
+  letter-spacing: 2px;
+}
+
+.progress-node.active .node-label {
+  color: #c9a227;
+}
+
+.progress-node.future .node-label {
+  opacity: 0.4;
+}
+
+.node-degree {
+  font-size: 0.68rem;
+  color: #3a2815;
+  letter-spacing: 1px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding-top: 14px;
+  border-top: 1px solid #1a1510;
+  font-size: 0.85rem;
+  color: #6b5a3a;
+}
+
+.progress-info strong {
+  color: #c9a227;
+}
+
+.exam-main {
+  max-width: 700px;
+  margin: 0 auto;
+  background: linear-gradient(165deg, #161210 0%, #0d0a08 100%);
+  border: 1px solid #2a2015;
+  border-radius: 4px;
+  padding: 32px;
+}
+
+.stage-info {
+  margin-bottom: 28px;
+}
+
+.stage-info h3 {
+  font-size: 1.3rem;
+  color: #d4a520;
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+  font-weight: normal;
+}
+
+.difficulty {
+  font-size: 0.82rem;
+  color: #c97040;
+  margin-bottom: 14px;
+  letter-spacing: 1px;
+}
+
+.stage-desc {
+  font-size: 0.92rem;
+  line-height: 2;
+  color: #8b7a60;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.exam-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 16px;
+  background: rgba(18, 16, 12, 0.5);
+  border-radius: 3px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: #4a3820;
+  letter-spacing: 1px;
+}
+
+.stat-value {
+  font-size: 1rem;
+  color: #c9a227;
+  font-weight: bold;
+}
+
+.exam-action {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.take-exam-btn {
+  padding: 16px 56px;
+  font-size: 1.1rem;
+  background: linear-gradient(180deg, #2a2015 0%, #1a150f 100%);
+  border: 2px solid #5a4520;
+  border-radius: 3px;
+  color: #d4a520;
+  cursor: pointer;
+  transition: background, color, border-color, transform, box-shadow, opacity, fill, stroke 0.4s ease;
+  letter-spacing: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.take-exam-btn::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, transparent, rgba(212, 165, 32, 0.1), transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.take-exam-btn:hover {
+  background: linear-gradient(180deg, #3d3020 0%, #251c12 100%);
+  border-color: #8b6914;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(139, 105, 20, 0.2);
+}
+
+.take-exam-btn:hover::before {
+  opacity: 1;
+}
+
+.exam-hint {
+  margin-top: 16px;
+  font-size: 0.82rem;
+  color: #4a3820;
+  font-style: italic;
+}
+
+.exam-loading {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.loading-text p {
+  font-size: 1rem;
+  color: #c9a227;
+  margin-bottom: 8px;
+  letter-spacing: 2px;
+}
+
+.loading-detail {
+  font-size: 0.82rem !important;
+  color: #6b5a3a !important;
+  font-style: italic !important;
+}
+
+.loading-bar {
+  width: 200px;
+  height: 4px;
+  background: #1a150f;
+  border-radius: 2px;
+  margin: 20px auto 0;
+  overflow: hidden;
+}
+
+.loading-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #5a4520, #c9a227);
+  animation: loading 1.5s ease-in-out infinite;
+}
+
+@keyframes loading {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+.exam-result {
+  text-align: center;
+  padding: 28px 20px;
+  animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.result-icon {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.exam-result h4 {
+  font-size: 1.4rem;
+  letter-spacing: 8px;
+  margin-bottom: 20px;
+  font-weight: normal;
+}
+
+.exam-result.pass h4 {
+  color: #6a9a4a;
+}
+
+.exam-result.fail h4 {
+  color: #c05040;
+}
+
+.result-details {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 20px;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.detail-row span {
+  font-size: 0.78rem;
+  color: #5a4830;
+  letter-spacing: 1px;
+}
+
+.detail-row strong {
+  font-size: 1.4rem;
+  color: #d4a520;
+  font-family: 'Georgia', serif;
+}
+
+.result-message {
+  font-size: 0.92rem;
+  line-height: 1.9;
+  color: #8b7a60;
+  max-width: 480px;
+  margin: 0 auto 24px;
+  text-align: justify;
+  padding: 16px;
+  background: rgba(18, 16, 12, 0.5);
+  border-left: 3px solid currentColor;
+  border-radius: 0 3px 3px 0;
+}
+
+.exam-result.pass .result-message {
+  border-left-color: #4a8c3a;
+  color: #7a9a6a;
+}
+
+.exam-result.fail .result-message {
+  border-left-color: #803030;
+  color: #9a6a5a;
+}
+
+.result-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.next-btn,
+.retry-btn {
+  padding: 12px 40px;
+  font-size: 0.95rem;
+  background: linear-gradient(180deg, #251c12 0%, #1a150f 100%);
+  border: 1px solid #3d3020;
+  border-radius: 3px;
+  color: #a08850;
+  cursor: pointer;
+  transition: background, color, border-color, transform, box-shadow, opacity, fill, stroke 0.3s ease;
+  letter-spacing: 4px;
+}
+
+.next-btn:hover {
+  background: linear-gradient(180deg, #352818 0%, #251c12 100%);
+  border-color: #5a4520;
+  color: #d4a520;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+}
+
+.retry-btn:hover {
+  background: linear-gradient(180deg, #2a1810 0%, #1a100c 100%);
+  border-color: #5a3030;
+  color: #c07060;
+}
+
+.retry-hint {
+  font-size: 0.78rem;
+  color: #4a3820;
+  font-style: italic;
+}
+
+.exam-history-panel {
+  max-width: 600px;
+  margin: 24px auto 0;
+  background: linear-gradient(165deg, #12100c 0%, #0a0806 100%);
+  border: 1px solid #1a1510;
+  border-radius: 4px;
+  padding: 20px;
+}
+
+.exam-history-panel h4 {
+  font-size: 0.88rem;
+  color: #5a4830;
+  letter-spacing: 5px;
+  margin-bottom: 14px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.exam-history-panel table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.exam-history-panel th {
+  padding: 8px 12px;
+  text-align: center;
+  color: #4a3820;
+  border-bottom: 1px solid #1a1510;
+  letter-spacing: 2px;
+  font-weight: normal;
+}
+
+.exam-history-panel td {
+  padding: 8px 12px;
+  text-align: center;
+  color: #6b5a3a;
+  border-bottom: 1px solid rgba(26, 21, 15, 0.5);
+  letter-spacing: 1px;
+}
+
+.exam-history-panel tr.passed td {
+  color: #6a9a4a;
+}
+
+.exam-history-panel tr.failed td {
+  color: #9a5a4a;
+}

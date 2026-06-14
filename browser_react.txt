@@ -1,0 +1,25 @@
+﻿[PAGE ERR] ReferenceError: memo is not defined
+=== 关键资源加载 ===
+200 http://localhost:5173/node_modules/.vite/deps/react.js?v=6f5dbdab (155 bytes)
+200 http://localhost:5173/node_modules/.vite/deps/chunk-REFQX4J5.js?v=6f5dbdab (77956 bytes)
+200 http://localhost:5173/node_modules/.vite/deps/chunk-373CG7ZK.js?v=6f5dbdab (928023 bytes)
+200 http://localhost:5173/src/components/ActionBar.tsx (13471 bytes)
+200 http://localhost:5173/src/components/ActionBar.css (3341 bytes)
+
+=== 浏览器内 React.memo 测试 ===
+{
+  defaultKeys: [
+    'Children',
+    'Component',
+    'Fragment',
+    'Profiler',
+    'PureComponent',
+    'StrictMode',
+    'Suspense',
+    '__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED',
+    'act',
+    'cloneElement'
+  ],
+  hasMemo: 'function',
+  memoType: 'function'
+}

@@ -1,0 +1,178 @@
+﻿=== ActionBar.tsx 完整编译产物 ===
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/ActionBar.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6f5dbdab"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=6f5dbdab"; const memo = __vite__cjsImport3_react["memo"];
+import "/src/components/ActionBar.css";
+const ActionBarImpl = function ActionBar({ onNextMonth, onSave, onOpenAchievements, onOpenHelp, onReturnToMenu, turn, canProceed }) {
+  return /* @__PURE__ */ jsxDEV("div", { className: "action-bar", children: [
+    /* @__PURE__ */ jsxDEV("div", { className: "action-left", children: /* @__PURE__ */ jsxDEV("span", { className: "turn-info", children: [
+      "第 ",
+      turn,
+      " 回合"
+    ] }, void 0, true, {
+      fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+      lineNumber: 37,
+      columnNumber: 9
+    }, this) }, void 0, false, {
+      fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+      lineNumber: 36,
+      columnNumber: 7
+    }, this),
+    /* @__PURE__ */ jsxDEV("div", { className: "action-center", children: /* @__PURE__ */ jsxDEV(
+      "button",
+      {
+        className: `action-btn primary ${!canProceed ? "disabled" : ""}`,
+        onClick: onNextMonth,
+        disabled: !canProceed,
+        children: [
+          /* @__PURE__ */ jsxDEV("span", { className: "btn-icon", children: "▸" }, void 0, false, {
+            fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+            lineNumber: 46,
+            columnNumber: 11
+          }, this),
+          /* @__PURE__ */ jsxDEV("span", { children: "下 月" }, void 0, false, {
+            fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+            lineNumber: 47,
+            columnNumber: 11
+          }, this)
+        ]
+      },
+      void 0,
+      true,
+      {
+        fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+        lineNumber: 41,
+        columnNumber: 9
+      },
+      this
+    ) }, void 0, false, {
+      fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+      lineNumber: 40,
+      columnNumber: 7
+    }, this),
+    /* @__PURE__ */ jsxDEV("div", { className: "action-right", children: [
+      onReturnToMenu && /* @__PURE__ */ jsxDEV(
+        "button",
+        {
+          className: "action-btn secondary menu-btn",
+          onClick: onReturnToMenu,
+          title: "返回主菜单（自动存档会被保留）",
+          "aria-label": "返回主菜单",
+          children: [
+            /* @__PURE__ */ jsxDEV("span", { className: "btn-icon", children: "↩" }, void 0, false, {
+              fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+              lineNumber: 59,
+              columnNumber: 13
+            }, this),
+            /* @__PURE__ */ jsxDEV("span", { children: "主菜单" }, void 0, false, {
+              fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+              lineNumber: 60,
+              columnNumber: 13
+            }, this)
+          ]
+        },
+        void 0,
+        true,
+        {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 53,
+          columnNumber: 9
+        },
+        this
+      ),
+      /* @__PURE__ */ jsxDEV("button", { className: "action-btn secondary", onClick: onOpenAchievements, children: [
+        /* @__PURE__ */ jsxDEV("span", { className: "btn-icon", children: "🏆" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 64,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("span", { children: "成就" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 65,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+        lineNumber: 63,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV("button", { className: "action-btn secondary", onClick: onOpenHelp, children: [
+        /* @__PURE__ */ jsxDEV("span", { className: "btn-icon", children: "❓" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 68,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("span", { children: "帮助" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 69,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+        lineNumber: 67,
+        columnNumber: 9
+      }, this),
+      /* @__PURE__ */ jsxDEV("button", { className: "action-btn secondary", onClick: onSave, children: [
+        /* @__PURE__ */ jsxDEV("span", { className: "btn-icon", children: "💾" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 72,
+          columnNumber: 11
+        }, this),
+        /* @__PURE__ */ jsxDEV("span", { children: "存 档" }, void 0, false, {
+          fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+          lineNumber: 73,
+          columnNumber: 11
+        }, this)
+      ] }, void 0, true, {
+        fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+        lineNumber: 71,
+        columnNumber: 9
+      }, this)
+    ] }, void 0, true, {
+      fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+      lineNumber: 51,
+      columnNumber: 7
+    }, this)
+  ] }, void 0, true, {
+    fileName: "C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx",
+    lineNumber: 35,
+    columnNumber: 5
+  }, this);
+};
+_c = ActionBarImpl;
+const ActionBar2 = memo(ActionBarImpl);
+_c2 = ActionBar2;
+export default ActionBar2;
+var _c, _c2;
+$RefreshReg$(_c, "ActionBarImpl");
+$RefreshReg$(_c2, "ActionBar");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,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Y3Rpb25CYXIiLCJvbk5leHRNb250aCIsIm9uU2F2ZSIsIm9uT3BlbkFjaGlldmVtZW50cyIsIm9uT3BlbkhlbHAiLCJvblJldHVyblRvTWVudSIsInR1cm4iLCJjYW5Qcm9jZWVkIiwiX2MiLCJfYzIiXSwiaWdub3JlTGlzdCI6W10sInNvdXJjZXMiOlsiQWN0aW9uQmFyLnRzeCJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBtZW1vIH0gZnJvbSAncmVhY3QnXG5pbXBvcnQgJy4vQWN0aW9uQmFyLmNzcydcblxuaW50ZXJmYWNlIEFjdGlvbkJhclByb3BzIHtcbiAgb25OZXh0TW9udGg6ICgpID0+IHZvaWRcbiAgb25TYXZlOiAoKSA9PiB2b2lkXG4gIG9uT3BlbkFjaGlldmVtZW50cz86ICgpID0+IHZvaWRcbiAgb25PcGVuSGVscD86ICgpID0+IHZvaWRcbiAgb25SZXR1cm5Ub01lbnU/OiAoKSA9PiB2b2lkXG4gIHR1cm46IG51bWJlclxuICBjYW5Qcm9jZWVkOiBib29sZWFuXG59XG5cbmNvbnN0IEFjdGlvbkJhckltcGwgPSBmdW5jdGlvbiBBY3Rpb25CYXIoeyBvbk5leHRNb250aCwgb25TYXZlLCBvbk9wZW5BY2hpZXZlbWVudHMsIG9uT3BlbkhlbHAsIG9uUmV0dXJuVG9NZW51LCB0dXJuLCBjYW5Qcm9jZWVkIH06IEFjdGlvbkJhclByb3BzKSB7XG4gIHJldHVybiAoXG4gICAgPGRpdiBjbGFzc05hbWU9XCJhY3Rpb24tYmFyXCI+XG4gICAgICA8ZGl2IGNsYXNzTmFtZT1cImFjdGlvbi1sZWZ0XCI+XG4gICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cInR1cm4taW5mb1wiPuesrCB7dHVybn0g5Zue5ZCIPC9zcGFuPlxuICAgICAgPC9kaXY+XG5cbiAgICAgIDxkaXYgY2xhc3NOYW1lPVwiYWN0aW9uLWNlbnRlclwiPlxuICAgICAgICA8YnV0dG9uXG4gICAgICAgICAgY2xhc3NOYW1lPXtgYWN0aW9uLWJ0biBwcmltYXJ5ICR7IWNhblByb2NlZWQgPyAnZGlzYWJsZWQnIDogJyd9YH1cbiAgICAgICAgICBvbkNsaWNrPXtvbk5leHRNb250aH1cbiAgICAgICAgICBkaXNhYmxlZD17IWNhblByb2NlZWR9XG4gICAgICAgID5cbiAgICAgICAgICA8c3BhbiBjbGFzc05hbWU9XCJidG4taWNvblwiPuKWuDwvc3Bhbj5cbiAgICAgICAgICA8c3Bhbj7kuIsg5pyIPC9zcGFuPlxuICAgICAgICA8L2J1dHRvbj5cbiAgICAgIDwvZGl2PlxuXG4gICAgICA8ZGl2IGNsYXNzTmFtZT1cImFjdGlvbi1yaWdodFwiPlxuICAgICAgICB7b25SZXR1cm5Ub01lbnUgJiYgKFxuICAgICAgICAgIDxidXR0b25cbiAgICAgICAgICAgIGNsYXNzTmFtZT1cImFjdGlvbi1idG4gc2Vjb25kYXJ5IG1lbnUtYnRuXCJcbiAgICAgICAgICAgIG9uQ2xpY2s9e29uUmV0dXJuVG9NZW51fVxuICAgICAgICAgICAgdGl0bGU9XCLov5Tlm57kuLvoj5zljZXvvIjoh6rliqjlrZjmoaPkvJrooqvkv53nlZnvvIlcIlxuICAgICAgICAgICAgYXJpYS1sYWJlbD1cIui/lOWbnuS4u+iPnOWNlVwiXG4gICAgICAgICAgPlxuICAgICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiYnRuLWljb25cIj7ihqk8L3NwYW4+XG4gICAgICAgICAgICA8c3Bhbj7kuLvoj5zljZU8L3NwYW4+XG4gICAgICAgICAgPC9idXR0b24+XG4gICAgICAgICl9XG4gICAgICAgIDxidXR0b24gY2xhc3NOYW1lPVwiYWN0aW9uLWJ0biBzZWNvbmRhcnlcIiBvbkNsaWNrPXtvbk9wZW5BY2hpZXZlbWVudHN9PlxuICAgICAgICAgIDxzcGFuIGNsYXNzTmFtZT1cImJ0bi1pY29uXCI+8J+Phjwvc3Bhbj5cbiAgICAgICAgICA8c3Bhbj7miJDlsLE8L3NwYW4+XG4gICAgICAgIDwvYnV0dG9uPlxuICAgICAgICA8YnV0dG9uIGNsYXNzTmFtZT1cImFjdGlvbi1idG4gc2Vjb25kYXJ5XCIgb25DbGljaz17b25PcGVuSGVscH0+XG4gICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiYnRuLWljb25cIj7inZM8L3NwYW4+XG4gICAgICAgICAgPHNwYW4+5biu5YqpPC9zcGFuPlxuICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9XCJhY3Rpb24tYnRuIHNlY29uZGFyeVwiIG9uQ2xpY2s9e29uU2F2ZX0+XG4gICAgICAgICAgPHNwYW4gY2xhc3NOYW1lPVwiYnRuLWljb25cIj7wn5K+PC9zcGFuPlxuICAgICAgICAgIDxzcGFuPuWtmCDmoaM8L3NwYW4+XG4gICAgICAgIDwvYnV0dG9uPlxuICAgICAgPC9kaXY+XG4gICAgPC9kaXY+XG4gIClcbn1cblxuLy8g5oCn6IO95LyY5YyWOiBtZW1vICsgZGVmYXVsdCBleHBvcnTvvIjnoa7kv50gZGVmYXVsdCBpbXBvcnQg5ZCN5a2X5q2j56Gu77yJXG5jb25zdCBBY3Rpb25CYXIgPSBtZW1vKEFjdGlvbkJhckltcGwpXG5leHBvcnQgZGVmYXVsdCBBY3Rpb25CYXJcbiJdLCJmaWxlIjoiQzovVXNlcnMvbW9saS9EZXNrdG9wL1RyYWUvY2hvbmd6aGVuLWdhbWUvc3JjL2NvbXBvbmVudHMvQWN0aW9uQmFyLnRzeCJ9

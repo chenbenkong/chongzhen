@@ -1,0 +1,26 @@
+﻿=== goto 5173 ===
+
+=== #root innerHTML 长度 === 141
+前 2000 字符:
+ 
+      <div class="app-loading">
+        <div class="app-loading-text">崇祯</div>
+        <div class="app-loading-bar"></div>
+      </div>
+    
+
+=== 所有 CSS class ===
+[ 'app-loading', 'app-loading-text', 'app-loading-bar' ]
+
+=== 所有 button 文本 ===
+[]
+
+=== ErrorBoundary 是否触发 === 0
+
+=== Console 日志 ===
+[debug] [vite] connecting...
+[debug] [vite] connected.
+[info] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold
+
+=== Page 错误 ===
+ReferenceError: memo is not defined

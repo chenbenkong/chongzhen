@@ -1,0 +1,11 @@
+﻿=== 1. 加载主菜单 ===
+
+=== 2. 点 "开 始 仕 途" ===
+title-btn 数: 1
+点击后 DOM: { nameInput: 2, originCard: 0, diffBtn: 38 }
+game-screen 存在: 0
+
+=== Page 错误 ===
+无错误
+
+=== 完成 ===

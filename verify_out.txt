@@ -1,0 +1,26 @@
+﻿=== goto 5173 ===
+
+=== BGM 按钮检测 ===
+fixed BGM: 0
+inline BGM: 0
+
+=== title-screen 直接子元素 ===
+title-screen 子元素数: 0
+
+=== FPS ===
+主菜单 FPS: 61
+
+=== 进游戏 ===
+node : 脚本失败: page.click: Timeout 30000ms exceeded.
+At line:14 char:1464
++ ... } catch {}; node "C:\Users\moli\Desktop\Trae\chongzhen-game\scripts\v ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (脚本失败: page.clic...000ms exceeded.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Call log:
+[2m  - waiting for locator('button.title-btn:has-text("开 始 仕 途")')[22m
+
+    at C:\Users\moli\Desktop\Trae\chongzhen-game\scripts\verify_bgm_node.cjs:54:14 {
+  name: 'TimeoutError'
+}

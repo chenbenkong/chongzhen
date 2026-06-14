@@ -1,0 +1,12 @@
+﻿[ERR] ReferenceError: memo is not defined
+Result: {
+  "ok": true,
+  "memo": "function",
+  "reactKeys": [
+    "Children",
+    "Component",
+    "Fragment",
+    "Profiler",
+    "PureComponent"
+  ]
+}

@@ -1,0 +1,17 @@
+﻿node : node:internal/process/promises:332
+At line:14 char:1464
++ ... } catch {}; node "C:\Users\moli\Desktop\Trae\chongzhen-game\scripts\t ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/process/promises:332:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.evaluate: TypeError: Failed to resolve module specifier '/node_modules/.vite/deps/react.js?v=6f5dbdab'
+    at eval (eval at evaluate (:302:30), <anonymous>:2:15)
+    at UtilityScript.evaluate (<anonymous>:304:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at C:\Users\moli\Desktop\Trae\chongzhen-game\scripts\test_cjs.cjs:8:24
+
+Node.js v26.1.0

@@ -1,0 +1,52 @@
+﻿StatusBar.tsx 长度: 15519
+前 1500 字符:
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/StatusBar.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6f5dbdab"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/StatusBar.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+import { BGMInlineButton } from "/src/components/BGM.tsx";
+import "/src/components/StatusBar.css";
+const StatusBarImpl = function StatusBar({ character, gameState, degree, onCheatClick }) {
+  const yearNames = [
+    "崇祯元年",
+    "崇祯二年",
+    "崇祯三年",
+    "崇祯四年",
+    "崇祯五年",
+    "崇祯六年",
+    "崇祯七年",
+    "崇祯八年",
+    "崇祯九年",
+    "崇祯十年",
+    "崇祯十一年",
+    "崇祯十二年",
+    "崇祯十三年",
+    "崇祯十四年",
+    "崇祯十五年",
+    "崇祯十六年",
+    "崇祯十七年"
+  ];
+  const yearIndex = Math.max(0, Math.min(yearNames.length - 1, gameState.currentYear - 1628
+
+位置 7106:  this);
+};
+_c = StatusBarImpl;
+const StatusBar2 = memo(StatusBarImpl);
+_c2 = StatusBar2;
+export default StatusBar2;
+var _c, _c2;
+$RefreshReg$(_c, "StatusBarImpl");
+$RefreshReg$(_c2, "StatusBar");
+if (

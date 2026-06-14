@@ -1,0 +1,13 @@
+﻿=== 验证 (无主动 import) ===
+fixed BGM: 1
+inline BGM: 0
+title-screen 子元素数: 13
+#root 长度: 1721
+
+无 Page 错误
+
+=== Warnings ===
+[长任务] 82ms
+[长任务] 89ms
+
+主菜单 FPS: 47

@@ -1,0 +1,66 @@
+
+> chongzhen-game@0.1.0 dev
+> vite
+
+Port 5173 is in use, trying another one...
+Port 5174 is in use, trying another one...
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m516[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5175[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m11:12:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:12:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:14:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:14:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:16:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:16:29[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:20:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:20:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:23:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:23:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:24:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.css[22m
+[2m11:27:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:28:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:28:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:28:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:29:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:29:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:29:58[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:30:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:30:21[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:30:30[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/AchievementPanel.tsx, /src/components/GameScreen.tsx, /src/components/GameOverScreen.tsx[22m
+[2m11:30:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:30:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:31:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:31:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:31:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:31:55[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:34:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:34:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:34:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameOverScreen.tsx[22m
+[2m11:44:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:15[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:35[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:40[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:44:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:45:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:46:29[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:47:18[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:47:44[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:48:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:48:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:49:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m
+[2m11:49:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/GameScreen.tsx, /src/components/CheatMode.tsx[22m

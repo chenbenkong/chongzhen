@@ -1,0 +1,6 @@
+﻿SUCCESS: The process with PID 2920 (child process of PID 21992) has been terminated.
+SUCCESS: The process with PID 21992 (child process of PID 8232) has been terminated.
+SUCCESS: The process with PID 12136 (child process of PID 10312) has been terminated.
+SUCCESS: The process with PID 8232 (child process of PID 18924) has been terminated.
+SUCCESS: The process with PID 10312 (child process of PID 3764) has been terminated.
+SUCCESS: The process with PID 18924 (child process of PID 22144) has been terminated.

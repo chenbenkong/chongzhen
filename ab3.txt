@@ -1,0 +1,14 @@
+﻿=== 找 React/__vite__cjsImport 出现 ===
+位置 7241: ntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invali
+React 出现次数: 1
+
+=== 找 __vite__cjsImport ===
+位置 160: otContext("/src/components/ActionBar.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=6f5dbdab"; const jsxDEV = __vite__cjsImport0_react_js
+位置 283: ct_jsx-dev-runtime.js?v=6f5dbdab"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== 
+__vite__cjsImport 出现次数: 2

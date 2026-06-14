@@ -1,0 +1,11 @@
+﻿[ERR] ReferenceError: memo is not defined
+result: { reactMemo: 'undefined', abSrc: null }
+
+=== ActionBar 编译产物 memo 行 ===
+{
+  len: 13393,
+  memoLines: [
+    '16: import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=6f5dbdab"; const memo = __vite__cjsImport3_react["memo"];',
+    '155: const ActionBar2 = memo(ActionBarImpl);'
+  ]
+}

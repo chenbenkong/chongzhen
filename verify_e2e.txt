@@ -1,0 +1,29 @@
+﻿=== 1. 加载主菜单 ===
+主菜单 FPS: 55
+
+=== 2. 进游戏 ===
+
+=== 3. 游戏内 FPS ===
+游戏内 FPS: 61
+game-screen 存在: 0
+组件计数: {
+  statusBar: 0,
+  attributePanel: 0,
+  statusPanel: 0,
+  eventDisplay: 0,
+  actionBar: 0,
+  bgmFixed: 0,
+  bgmInline: 0
+}
+history-panel ul 不存在 (可能没有事件历史)
+
+=== 5. 整页滚动 ===
+整页滚动 FPS: 61
+
+=== 6. 切场景（下月）===
+找不到下月按钮
+
+=== Page 错误 ===
+无错误
+
+=== 完成 ===

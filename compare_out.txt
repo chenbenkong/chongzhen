@@ -1,0 +1,25 @@
+﻿=== ActionBar memo import ===
+shRuntime.getRefreshReg("C:/Users/moli/Desktop/Trae/chongzhen-game/src/components/ActionBar.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=6f5dbdab"; const memo = __vite__cjsImport3_react["memo"];
+import "/src/components/ActionBar.css";
+const ActionBarImpl = function ActionBar({ onNextMo
+
+=== StatusBar memo import ===
+
+=== ActionBar memo() 调用 ===
+tsx",
+    lineNumber: 35,
+    columnNumber: 5
+  }, this);
+};
+_c = ActionBarImpl;
+const ActionBar2 = memo(ActionBarImpl);
+_c2 = ActionBar2;
+export default ActionBar2;
+var _c, _c2;
+$RefreshReg$(_c, "ActionBarImpl");
+$RefreshReg$(_c2, "ActionBar");
+if (import.meta.hot && !inWebWorker) {
+  window.$Refre
